@@ -1,4 +1,4 @@
-# ¡Hola! Soy Germán Figueroa (Alonso) 👋
+# ¡Hola! Soy Alonso 👋
 
 **Líder Técnico FullStack & Arquitecto Cloud** con más de 8 años de experiencia diseñando plataformas escalables, liderando equipos ágiles y optimizando infraestructura en la nube. 
 
